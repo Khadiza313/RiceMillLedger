@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supplier | Rice Mill Ledger</title>
+  <link rel="stylesheet" href="supplier.css">
+</head>
+<body>
+  <header>
+    <h1>Supplier</h1>
+    <a href="../Home/home.html">Home</a>
+  </header>
+
+  <main>
+    <form id="supplierForm">
+      <input type="text" id="name" placeholder="Supplier name" required>
+      <input type="tel" id="phone" placeholder="Phone number" required>
+      <input type="text" id="address" placeholder="Address">
+      <button type="submit">Save</button>
+    </form>
+
+    <div class="table-box">
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Phone</th>
+            <th>Address</th>
+            <th>Due</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="supplierList"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="supplier.js"></script>
+</body>
+</html>
