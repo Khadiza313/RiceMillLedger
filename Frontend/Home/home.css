@@ -1,0 +1,24 @@
+body { margin: 0; font-family: Arial, sans-serif; background: #eef2ea; }
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  background: #1f5c3a;
+  color: white;
+}
+
+button { padding: 8px 16px; cursor: pointer; }
+
+#welcome, .summary, nav { max-width: 800px; margin: 20px auto; padding: 0 16px; }
+
+.summary, nav {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+}
+
+.summary div, nav a { background: white; padding: 24px 16px; }
+.summary b { display: block; font-size: 24px; }
+nav a { border-left: 6px solid #e2a92b; color: #1f5c3a; text-decoration: none; }
