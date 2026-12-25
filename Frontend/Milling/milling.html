@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Milling | Rice Mill Ledger</title>
+  <link rel="stylesheet" href="milling.css">
+</head>
+<body>
+  <header><h1>Paddy Milling</h1><a href="../Home/home.html">Home</a></header>
+  <main>
+    <p class="info">Paddy in stock: <b id="paddyStock">0</b> kg</p>
+    <form id="form">
+      <label>Date <input type="date" id="date" required></label>
+      <label>Paddy used (kg) <input type="number" id="paddy_kg" min="0.01" step="0.01" required></label>
+      <label>Rice (kg) <input type="number" id="rice_kg" min="0.01" step="0.01" required></label>
+      <label>Broken rice / Khud (kg) <input type="number" id="broken_kg" min="0" step="0.01" value="0"></label>
+      <label>Bran / Kura (kg) <input type="number" id="bran_kg" min="0" step="0.01" value="0"></label>
+      <label>Husk / Tush (kg) <input type="number" id="husk_kg" min="0" step="0.01" value="0"></label>
+      <div class="calc">Rice yield: <b id="yield">0</b> %</div>
+      <button type="submit">Save Milling</button>
+    </form>
+    <div class="table-box"><table>
+      <thead><tr><th>Date</th><th>Paddy</th><th>Rice</th><th>Khud</th><th>Kura</th><th>Tush</th><th>Yield</th><th>Action</th></tr></thead>
+      <tbody id="list"></tbody>
+    </table></div>
+  </main>
+  <script src="../shared/common.js"></script>
+  <script src="milling.js"></script>
+</body>
+</html>
